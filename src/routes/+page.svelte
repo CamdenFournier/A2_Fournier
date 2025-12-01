@@ -2,6 +2,13 @@
     import Todo from './todo.svelte';
 </script>
 
-<h1>My Todo App</h1>
+<div class="div1">
+    <h1>The Ultimate Todo List</h1>
+    <div class="div2">
+        <Todo/>
+    </div>
+</div>
 
-<Todo/>
+<style>
+    @import '../style.css';
+</style>

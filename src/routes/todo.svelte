@@ -24,7 +24,7 @@
 
     <form onsubmit={addItem}>
         <input type="text" bind:value={todoItem}>
-        <button type="submit">Add</button>
+        <button type="submit" class="addbutton">Add</button>
     </form>
 
     <div class="todo-list">
@@ -38,17 +38,3 @@
             {/each}
         </ul>
     </div>
-<style>
-    ul {
-        list-style: none;
-    }
-    input[type="checkbox"] {
-        height: 20px;
-        width: 20px;
-        accent-color: green;
-    }
-    li span.done {
-        text-decoration: line-through;
-        color: grey;
-    }
-</style>

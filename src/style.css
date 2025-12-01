@@ -1,0 +1,110 @@
+/* body, h1, div1, div2 all related to basic document-wide changes, moreso related to backgrounds and formatting*/
+body {
+    background-color: rgb(43, 43, 43);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #FDFAF3;
+}
+
+h1 {
+    color: #FDFAF3;
+    text-align: center;
+}
+
+.div1 {
+    background-color: #474550;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+    padding: 5%;
+    border-radius: 10%;
+}
+
+.div2 {
+    margin-left: 0;
+}
+
+
+/* button is general changes for both buttons, but more specifically the X button */
+button {
+  background-color: #FDFAF3;
+  color: rgb(43, 43, 43);
+  padding: 5px 10px;
+  text-align: center;
+  font-size: 16px;
+  transition-duration: 0.3s;
+  cursor: pointer;
+  border: 3px solid #f44336;
+  border-radius: 5px;
+  vertical-align: middle;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #f44336;
+  color: #FDFAF3;
+}
+
+
+/* this changes any formatting that doesnt fit the add button that was inherited from the X button */
+.addbutton {
+    border: 3px solid rgb(43, 43, 43);
+    background-color: #FDFAF3;
+    color: rgb(43, 43, 43);
+    text-align: center;
+    font-size: 14px;
+    transition-duration: 0.3s;
+    cursor: pointer;
+}
+
+.addbutton:hover {
+  background-color: rgb(27, 27, 27);
+  color: #FDFAF3;
+}
+
+
+/* formatting the list */
+ul {
+    list-style: none;
+    font-size: 20px;
+    vertical-align: middle;
+    padding: 0;
+    margin: auto;
+    text-transform: capitalize;
+}
+
+li {
+    margin-top: 5px;
+}
+
+li span.done {
+    text-decoration: line-through;
+    color: #f44336;
+}
+
+
+/* changing the various input fields*/
+input[type="checkbox"] {
+    height: 30px;
+    width: 30px;
+    vertical-align: middle;
+    justify-content: left;
+}
+
+input[type="text"] {
+    color: rgb(43, 43, 43);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: italic;
+    border: 3px solid rgb(43, 43, 43);
+    border-radius: 5px;
+    vertical-align: middle;
+    font-size: 14px;
+    padding: 5px 10px;
+}
+
+input[type="text"]:hover {
+    border: 3px solid #176d25;
+    border-radius: 5px;
+    color: #176d25;
+}
